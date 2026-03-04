@@ -11,8 +11,8 @@ jobs:
   test:
     env: 
       MONGODB_CLUSTER_ADDRESS: cluster0.gibxdlc.mongodb.net
-      MONGODB_USERNAME: jesuszapata_db_user
-      MONGODB_PASSWORD: jb9kO3RnX6zen8tp
+      MONGODB_USERNAME: ${{ secrets.MONGODB_USERNAME }}
+      MONGODB_PASSWORD: ${{ secrets.MONGODB_PASSWORD }}
       PORT: 8080
     runs-on: ubuntu-latest
     steps:
